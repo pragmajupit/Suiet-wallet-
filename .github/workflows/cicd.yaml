@@ -2,7 +2,7 @@ name: SUIET_KIT_CICD_PIPELINE
 on:
   push:
     tags:
-      - v*
+      - v[0-9]+.[0-9]+.[0-9]+
 jobs:
   build:
     runs-on: ubuntu-20.04
